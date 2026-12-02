@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="พอร์ตโฟลิโอผลงานตัดต่อวิดีโอและมัลติมีเดีย สำหรับสมัครฝึกงาน">
+  <title>Kritsanapol Praiwong | Video Editing Portfolio</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #101827;
+      --muted: #657084;
+      --paper: #f5f6f8;
+      --white: #fff;
+      --blue: #4b83f5;
+      --mint: #a5f2dd;
+      --line: #e4e8ef;
+      --radius: 24px;
+      font-family: "Leelawadee UI", "Noto Sans Thai", Tahoma, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; color: var(--ink); background: var(--paper); line-height: 1.65; }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1160px, calc(100% - 44px)); margin: 0 auto; }
+    .topbar { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 22px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: .02em; }
+    .brand-mark { display: grid; width: 40px; height: 40px; place-items: center; border-radius: 13px; color: var(--white); background: var(--ink); font-size: 14px; }
+    .brand small { display: block; color: var(--muted); font-size: 10px; letter-spacing: .16em; line-height: 1.2; }
+    .nav { display: flex; align-items: center; gap: 30px; color: #515c6d; font-size: 14px; }
+    .nav a:hover { color: var(--blue); }
+    .nav .nav-cta { padding: 10px 17px; border: 1px solid #d8deea; border-radius: 999px; color: var(--ink); font-weight: 700; }
+    .hero { position: relative; display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: 60px; min-height: 560px; padding: 54px 0 76px; }
+    .hero::before { position: absolute; z-index: -1; top: 18px; left: -110px; width: 480px; height: 480px; border-radius: 50%; background: radial-gradient(circle, rgba(75,131,245,.12), transparent 70%); content: ""; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #4e607b; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+    .eyebrow::before { width: 8px; height: 8px; border-radius: 50%; background: #34bd96; content: ""; }
+    .hero-name { margin: 18px 0 0; font-size: 19px; font-weight: 900; line-height: 1.35; }
+    .hero-name span { display: block; margin-top: 2px; color: var(--muted); font-size: 13px; font-weight: 650; letter-spacing: .035em; }
+    h1 { max-width: 660px; margin: 20px 0 18px; font-size: clamp(42px, 6vw, 72px); line-height: 1.12; letter-spacing: -.045em; }
+    h1 span { color: var(--blue); }
+    .hero-copy { max-width: 590px; margin: 0; color: var(--muted); font-size: 18px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 0 21px; border: 1px solid var(--ink); border-radius: 999px; background: var(--ink); color: var(--white); font-size: 14px; font-weight: 800; transition: transform .18s, background .18s; }
+    .button:hover { transform: translateY(-2px); background: #263650; }
+    .button.secondary { background: transparent; color: var(--ink); }
+    .button.secondary:hover { background: var(--white); }
+    .portrait-wrap { position: relative; justify-self: center; width: min(100%, 390px); padding: 12px; border: 1px solid rgba(255,255,255,.8); border-radius: 32px; background: rgba(255,255,255,.65); box-shadow: 0 26px 70px rgba(26,43,72,.13); transform: rotate(2deg); }
+    .portrait { display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: 23px; background: #dce7f5; object-fit: cover; object-position: center 38%; }
+    .portrait-tag { position: absolute; right: -20px; bottom: 32px; padding: 14px 18px; border: 1px solid rgba(255,255,255,.7); border-radius: 17px; background: var(--white); box-shadow: 0 10px 30px rgba(26,43,72,.12); font-size: 12px; font-weight: 800; letter-spacing: .04em; transform: rotate(-2deg); }
+    .portrait-tag span { display: block; color: var(--muted); font-size: 10px; font-weight: 600; letter-spacing: .08em; }
+    .stats { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; overflow: hidden; border: 1px solid var(--line); border-radius: 20px; background: var(--line); }
+    .stat { padding: 20px 24px; background: var(--white); }
+    .stat strong { display: block; font-size: 25px; line-height: 1.2; }
+    .stat span { color: var(--muted); font-size: 13px; }
+    section { scroll-margin-top: 26px; }
+    .section { padding: 104px 0 0; }
+    .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 28px; margin-bottom: 30px; }
+    .section-kicker { margin: 0 0 7px; color: var(--blue); font-size: 12px; font-weight: 900; letter-spacing: .15em; text-transform: uppercase; }
+    h2 { margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.2; letter-spacing: -.03em; }
+    .section-note { max-width: 390px; margin: 0; color: var(--muted); font-size: 14px; }
+    .about-card { display: grid; grid-template-columns: .75fr 1.25fr; gap: 30px; padding: 34px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+    .about-label { color: var(--muted); font-size: 13px; font-weight: 700; }
+    .about-main p { margin: 0 0 20px; color: #4d586b; }
+    .chips { display: flex; flex-wrap: wrap; gap: 9px; }
+    .chip { padding: 7px 12px; border: 1px solid #e1e7f1; border-radius: 999px; background: #f8faff; color: #46546c; font-size: 12px; font-weight: 700; }
+    .toolset { margin-top: 24px; }
+    .toolset-label { margin: 0 0 12px; color: var(--muted); font-size: 13px; font-weight: 800; }
+    .tool-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+    .tool-card { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 9px; padding: 14px 7px 12px; border: 1px solid var(--line); border-radius: 16px; background: #fbfcfe; text-align: center; }
+    .tool-logo { display: grid; width: 54px; height: 54px; place-items: center; overflow: hidden; border-radius: 14px; }
+    .tool-logo svg { display: block; width: 39px; height: 39px; }
+    .tool-name { color: #3f4c61; font-size: 11px; font-weight: 800; line-height: 1.3; }
+    .tool-capcut { background: #111827; color: white; }
+    .tool-adobe { font-family: Arial, sans-serif; font-size: 28px; font-weight: 700; letter-spacing: -2px; }
+    .tool-ps { border: 1px solid #31a8ff; background: #001e36; color: #31a8ff; }
+    .tool-ai { border: 1px solid #ff9a00; background: #2b1600; color: #ff9a00; }
+    .tool-pr { border: 1px solid #9999ff; background: #1e1033; color: #c7c7ff; }
+    .tool-vscode { background: #112b40; color: #39aaf4; }
+    .projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; }
+    .project { overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); box-shadow: 0 8px 26px rgba(20,32,53,.035); transition: transform .2s, box-shadow .2s; }
+    .project:hover { transform: translateY(-4px); box-shadow: 0 18px 34px rgba(20,32,53,.09); }
+    .media { display: grid; min-height: 250px; place-items: center; overflow: hidden; background: #101827; }
+    .media video { display: block; width: 100%; max-height: 390px; aspect-ratio: 16 / 9; background: #101827; object-fit: contain; }
+    .project-body { padding: 22px 23px 24px; }
+    .project-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 9px; color: #788398; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .project-meta b { color: var(--blue); }
+    h3 { margin: 0 0 8px; font-size: 21px; line-height: 1.35; }
+    .project-body p { margin: 0; color: var(--muted); font-size: 14px; }
+    .contact { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 28px; margin: 100px 0 44px; padding: 38px; border-radius: 28px; background: var(--ink); color: var(--white); }
+    .contact .section-kicker { color: var(--mint); }
+    .contact h2 { max-width: 630px; }
+    .contact p { max-width: 650px; margin: 12px 0 0; color: #bac5d6; }
+    .contact .button { border-color: var(--mint); background: var(--mint); color: #142033; white-space: nowrap; }
+    .contact .button:hover { background: #c4f8e9; }
+    .contact-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 10px; }
+    .contact-actions .button { max-width: 100%; }
+    .contact-actions .contact-phone { border-color: #60708a; background: transparent; color: var(--white); }
+    .contact-actions .contact-phone:hover { background: #263650; }
+    .contact-hint { margin-top: 15px; color: #a9b6cb; font-size: 12px; }
+    footer { display: flex; justify-content: space-between; gap: 18px; padding: 0 0 28px; color: #7a8495; font-size: 12px; }
+    @media (max-width: 760px) {
+      .wrap { width: min(100% - 30px, 560px); }
+      .topbar { padding: 16px 0; }
+      .nav { gap: 14px; font-size: 12px; }
+      .nav a:not(.nav-cta) { display: none; }
+      .nav .nav-cta { padding: 8px 12px; }
+      .hero { grid-template-columns: 1fr; gap: 34px; min-height: auto; padding: 54px 0 50px; }
+      .hero-copy { font-size: 16px; }
+      .portrait-wrap { width: min(80%, 330px); }
+      .portrait-tag { right: -14px; }
+      .stats { grid-template-columns: 1fr; }
+      .stat { display: flex; align-items: center; justify-content: space-between; gap: 18px; padding: 13px 18px; }
+      .stat strong { font-size: 20px; }
+      .section { padding-top: 76px; }
+      .section-heading { display: block; }
+      .section-note { margin-top: 12px; }
+      .about-card { grid-template-columns: 1fr; gap: 10px; padding: 24px; }
+      .projects { grid-template-columns: 1fr; gap: 16px; }
+      .media { min-height: 190px; }
+      .project-body { padding: 19px; }
+      .contact { grid-template-columns: 1fr; gap: 22px; margin-top: 76px; padding: 28px 23px; }
+      .contact .button { justify-self: start; }
+      footer { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="กลับไปด้านบน">
+        <span class="brand-mark">V.</span>
+        <span>PORTFOLIO<small>VIDEO & MULTIMEDIA</small></span>
+      </a>
+      <nav class="nav" aria-label="เมนูหลัก">
+        <a href="#about">เกี่ยวกับ</a>
+        <a href="#work">ผลงาน</a>
+        <a class="nav-cta" href="#contact">ติดต่อเรื่องฝึกงาน ↗</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="top">
+        <div>
+          <div class="eyebrow">Digital Multimedia Arts · Video Editing</div>
+          <p class="hero-name">กฤษณะพล ไพรวงษ์<span>Kritsanapol Praiwong</span></p>
+          <h1>ตัดต่อภาพ<br><span>เล่าเรื่องให้ชัด</span></h1>
+          <p class="hero-copy">นักศึกษาชั้นปีที่ 4 สาขาเทคโนโลยีดิจิทัลมัลติมีเดียอาร์ต กำลังมองหาโอกาสฝึกงานด้านตัดต่อวิดีโอ และพัฒนาทักษะการทำงานจริงกับทีมครีเอทีฟ</p>
+          <div class="hero-actions">
+            <a class="button" href="#work">ชมผลงาน <span aria-hidden="true">↓</span></a>
+            <a class="button secondary" href="#about">แนะนำตัว</a>
+          </div>
+        </div>
+        <div class="portrait-wrap">
+          <img class="portrait" src="assets/Gemini_Generated_Image_73pzwo73pzwo73pz.jpg" alt="รูปโปรไฟล์สำหรับพอร์ตโฟลิโอ">
+          <div class="portrait-tag">VIDEO EDITOR<span>INTERNSHIP PORTFOLIO</span></div>
+        </div>
+      </section>
+
+      <div class="stats" aria-label="สรุปพอร์ตโฟลิโอ">
+        <div class="stat"><strong>04</strong><span>ผลงานที่คัดมาแสดง</span></div>
+        <div class="stat"><strong>ปี 4</strong><span>นักศึกษาชั้นปีที่ 4</span></div>
+      </div>
+
+      <section class="section" id="about">
+        <div class="section-heading">
+          <div><p class="section-kicker">About</p><h2>เกี่ยวกับผม</h2></div>
+          <p class="section-note">พื้นที่แนะนำตัวสำหรับผู้รับสมัครฝึกงาน ดูได้ทั้งตัวตน ความสนใจ และผลงานที่ลงมือทำ</p>
+        </div>
+        <div class="about-card">
+          <div class="about-label">สิ่งที่สนใจ</div>
+          <div class="about-main">
+            <p>ผมกำลังศึกษาอยู่ชั้นปีที่ 4 ในสาขาเทคโนโลยีดิจิทัลมัลติมีเดียอาร์ต สนใจการตัดต่อวิดีโอ การเล่าเรื่องผ่านภาพและเสียง รวมถึงการสร้างสื่อดิจิทัลหลากหลายรูปแบบ ผลงานด้านล่างรวบรวมทั้งงานวิดีโอ งานพากย์ และโปรเจกต์เกม</p>
+            <div class="chips"><span class="chip">ตัดต่อวิดีโอ</span><span class="chip">เล่าเรื่องด้วยภาพ</span><span class="chip">พากย์เสียง</span><span class="chip">มัลติมีเดีย</span></div>
+            <div class="toolset">
+              <p class="toolset-label">โปรแกรมที่ใช้</p>
+              <div class="tool-grid" aria-label="โปรแกรมที่ใช้">
+                <div class="tool-card"><span class="tool-logo tool-capcut" role="img" aria-label="โลโก้ CapCut"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 12h14l18 12-18 12H8l18-12L8 12zm32 0H26L8 24l18 12h14L22 24l18-12z" fill="currentColor"/></svg></span><span class="tool-name">CapCut</span></div>
+                <div class="tool-card"><span class="tool-logo tool-adobe tool-ps" role="img" aria-label="โลโก้ Adobe Photoshop">Ps</span><span class="tool-name">Adobe<br>Photoshop</span></div>
+                <div class="tool-card"><span class="tool-logo tool-adobe tool-ai" role="img" aria-label="โลโก้ Adobe Illustrator">Ai</span><span class="tool-name">Adobe<br>Illustrator</span></div>
+                <div class="tool-card"><span class="tool-logo tool-vscode" role="img" aria-label="โลโก้ Visual Studio Code"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M39 5 18 22 9 14 4 18v12l5 4 9-8 21 17 6-3V8l-6-3z" fill="currentColor"/><path d="m21 24 15-10v20L21 24z" fill="#112b40"/></svg></span><span class="tool-name">Visual Studio<br>Code</span></div>
+                <div class="tool-card"><span class="tool-logo tool-adobe tool-pr" role="img" aria-label="โลโก้ Adobe Premiere Pro">Pr</span><span class="tool-name">Adobe<br>Premiere Pro</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="work">
+        <div class="section-heading">
+          <div><p class="section-kicker">Selected work</p><h2>ผลงานของผม</h2></div>
+          <p class="section-note">กดเล่นวิดีโอเพื่อชมผลงาน แต่ละชิ้นเปิดดูแยกกันได้</p>
+        </div>
+        <div class="projects">
+          <article class="project">
+            <div class="media"><video controls playsinline preload="metadata" poster="assets/งานพากย์-preview.jpg" aria-label="วิดีโองานพากย์และตัดต่อ"><source src="https://github.com/gunzblue123-hue/kritsanapol-praiwong-portfolio/releases/download/v1.0/voice-over-edit.mp4" type="video/mp4">เบราว์เซอร์นี้ไม่รองรับการเล่นวิดีโอ MP4</video></div>
+            <div class="project-body"><div class="project-meta"><b>01 · Voice & Edit</b><span>Video</span></div><h3>งานพากย์และตัดต่อ</h3><p>ผลงานที่รวมการพากย์เสียงและการตัดต่อวิดีโอไว้ในชิ้นเดียว</p></div>
+          </article>
+          <article class="project">
+            <div class="media"><video controls playsinline preload="metadata" poster="assets/งานตัดต่อ-preview.jpg" aria-label="วิดีโอตัวอย่างงานตัดต่อ"><source src="https://github.com/gunzblue123-hue/kritsanapol-praiwong-portfolio/releases/download/v1.0/editing.mp4" type="video/mp4">เบราว์เซอร์นี้ไม่รองรับการเล่นวิดีโอ MP4</video></div>
+            <div class="project-body"><div class="project-meta"><b>02 · Editing</b><span>Video</span></div><h3>ตัวอย่างงานตัดต่อ</h3><p>ตัวอย่างผลงานตัดต่อที่คัดมาแสดงในพอร์ตสมัครฝึกงาน</p></div>
+          </article>
+          <article class="project">
+            <div class="media"><video controls playsinline preload="metadata" poster="assets/งานนิทาน-preview.jpg" aria-label="วิดีโองานนิทาน"><source src="https://github.com/gunzblue123-hue/kritsanapol-praiwong-portfolio/releases/download/v1.0/storytelling.mp4" type="video/mp4">เบราว์เซอร์นี้ไม่รองรับการเล่นวิดีโอ MP4</video></div>
+            <div class="project-body"><div class="project-meta"><b>03 · Storytelling</b><span>Video</span></div><h3>งานนิทาน</h3><p>ผลงานวิดีโอในรูปแบบนิทาน แสดงการนำเสนอเนื้อหาเป็นเรื่องราว</p></div>
+          </article>
+          <article class="project">
+            <div class="media"><video controls playsinline preload="metadata" poster="assets/เกม-preview.jpg" aria-label="วิดีโอโปรเจกต์เกม"><source src="https://github.com/gunzblue123-hue/kritsanapol-praiwong-portfolio/releases/download/v1.0/game-project.mp4" type="video/mp4">เบราว์เซอร์นี้ไม่รองรับการเล่นวิดีโอ MP4</video></div>
+            <div class="project-body"><div class="project-meta"><b>04 · Multimedia</b><span>Game</span></div><h3>เกมที่ทำ</h3><p>โปรเจกต์เกมที่ช่วยเสริมพอร์ตด้านเทคโนโลยีดิจิทัลมัลติมีเดีย</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div>
+          <p class="section-kicker">Next step</p>
+          <h2>กำลังมองหาโอกาสฝึกงานด้านตัดต่อวิดีโอ</h2>
+          <p>สนใจเรียนรู้ขั้นตอนการทำงานจริง และพัฒนาผลงานร่วมกับทีม</p>
+          <div class="contact-hint">ก่อนส่งพอร์ตให้บริษัท อย่าลืมเพิ่มชื่อและช่องทางติดต่อของคุณ</div>
+        </div>
+        <div class="contact-actions">
+          <a class="button" href="mailto:gunzblue123@gmail.com">อีเมล: gunzblue123@gmail.com</a>
+          <a class="button contact-phone" href="tel:+66959386701">โทร: 0959386701</a>
+        </div>
+      </section>
+    </main>
+    <footer><span>Portfolio · Digital Multimedia Arts</span><span>© <span id="year">2026</span> Video Editing</span></footer>
+  </div>
+</body>
+</html>
+
