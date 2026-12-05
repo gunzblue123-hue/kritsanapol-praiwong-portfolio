@@ -63,6 +63,12 @@
     h2 { margin: 0; font-size: clamp(30px, 4vw, 44px); line-height: 1.2; letter-spacing: -.03em; }
     .section-note { max-width: 390px; margin: 0; color: var(--muted); font-size: 14px; }
     .about-card { display: grid; grid-template-columns: .75fr 1.25fr; gap: 30px; padding: 34px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--white); }
+    .education-card { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 16px; background: #fbfcfe; }
+    .education-card img { display: block; flex: 0 0 auto; width: 98px; height: 48px; object-fit: contain; }
+    .education-copy { display: flex; min-width: 0; flex-direction: column; gap: 3px; }
+    .education-copy span { color: var(--muted); font-size: 12px; font-weight: 700; }
+    .education-copy strong { color: var(--ink); font-size: 15px; line-height: 1.35; }
+    .education-copy small { color: var(--muted); font-size: 12px; }
     .about-label { color: var(--muted); font-size: 13px; font-weight: 700; }
     .about-main p { margin: 0 0 20px; color: #4d586b; }
     .chips { display: flex; flex-wrap: wrap; gap: 9px; }
@@ -173,8 +179,16 @@
           <p class="section-note">พื้นที่แนะนำตัวสำหรับผู้รับสมัครฝึกงาน ดูได้ทั้งตัวตน ความสนใจ และผลงานที่ลงมือทำ</p>
         </div>
         <div class="about-card">
-          <div class="about-label">สิ่งที่สนใจ</div>
+          <div class="about-label">ประวัติการศึกษาและความสนใจ</div>
           <div class="about-main">
+            <div class="education-card">
+              <img src="https://mut.ac.th/wp-content/uploads/2025/10/MAHANAKORN-UNIVERSITY-OF-TECHNOLOGY-Logo.svg" alt="ตราสัญลักษณ์มหาวิทยาลัยเทคโนโลยีมหานคร" loading="lazy" decoding="async">
+              <div class="education-copy">
+                <span>สถานศึกษา</span>
+                <strong>มหาวิทยาลัยเทคโนโลยีมหานคร</strong>
+                <small>Mahanakorn University of Technology</small>
+              </div>
+            </div>
             <p>ผมกำลังศึกษาอยู่ชั้นปีที่ 4 ในสาขาเทคโนโลยีดิจิทัลมัลติมีเดียอาร์ต สนใจการตัดต่อวิดีโอ การเล่าเรื่องผ่านภาพและเสียง รวมถึงการสร้างสื่อดิจิทัลหลากหลายรูปแบบ ผลงานด้านล่างรวบรวมทั้งงานวิดีโอ งานพากย์ และโปรเจกต์เกม</p>
             <div class="chips"><span class="chip">ตัดต่อวิดีโอ</span><span class="chip">เล่าเรื่องด้วยภาพ</span><span class="chip">พากย์เสียง</span><span class="chip">มัลติมีเดีย</span></div>
             <div class="toolset">
