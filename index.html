@@ -48,6 +48,10 @@
     .button:hover { transform: translateY(-2px); background: #263650; }
     .button.secondary { background: transparent; color: var(--ink); }
     .button.secondary:hover { background: var(--white); }
+    .button.resume-cta { min-height: 54px; padding: 0 23px; border-color: #315fe0; background: linear-gradient(135deg, #4b83f5, #315fe0); box-shadow: 0 10px 24px rgba(49,95,224,.25); color: var(--white); }
+    .button.resume-cta:hover { background: linear-gradient(135deg, #3f75e8, #254fc8); box-shadow: 0 13px 28px rgba(49,95,224,.32); }
+    .button.resume-cta:focus-visible { outline: 3px solid rgba(75,131,245,.35); outline-offset: 4px; }
+    .button.resume-cta svg { width: 18px; height: 18px; }
     .portrait-wrap { position: relative; justify-self: center; width: min(100%, 390px); padding: 12px; border: 1px solid rgba(255,255,255,.8); border-radius: 32px; background: rgba(255,255,255,.65); box-shadow: 0 26px 70px rgba(26,43,72,.13); transform: rotate(2deg); }
     .portrait { display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: 23px; background: #dce7f5; object-fit: cover; object-position: center 38%; }
     .portrait-tag { position: absolute; right: -20px; bottom: 32px; padding: 14px 18px; border: 1px solid rgba(255,255,255,.7); border-radius: 17px; background: var(--white); box-shadow: 0 10px 30px rgba(26,43,72,.12); font-size: 12px; font-weight: 800; letter-spacing: .04em; transform: rotate(-2deg); }
@@ -159,7 +163,7 @@
           <p class="hero-duration"><strong>ระยะเวลาฝึกงาน</strong><span>1 เมษายน – 31 พฤษภาคม</span></p>
           <div class="hero-actions">
             <a class="button" href="#work">ชมผลงาน <span aria-hidden="true">↓</span></a>
-            <a class="button secondary" href="assets/resume-kritsanapol.pdf" target="_blank" rel="noopener">เปิดเรซูเม่ PDF ↗</a>
+            <a class="button resume-cta" href="assets/resume-kritsanapol.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 15h8M8 18h6"/></svg>ดูเรซูเม่ PDF <span aria-hidden="true">↗</span></a>
             <a class="button secondary" href="#about">แนะนำตัว</a>
           </div>
         </div>
