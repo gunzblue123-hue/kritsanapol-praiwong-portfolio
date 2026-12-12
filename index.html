@@ -162,6 +162,7 @@
     .play-button:hover { background: var(--lime); color: #171a12; }
     .play-icon { display: grid; width: 25px; height: 25px; place-items: center; border-radius: 50%; background: var(--lime); color: #171a12; font-size: 10px; }
     .preview-video { position: absolute; z-index: 3; inset: 0; display: none; width: 100%; height: 100%; background: #050505; object-fit: contain; }
+    .preview-video.youtube-player { border: 0; object-fit: initial; }
     .preview-video.is-active { display: block; }
     .playback-fallback { position: absolute; z-index: 5; left: 16px; bottom: 50px; padding: 8px 12px; border: 1px solid rgba(255,255,255,.25); border-radius: 999px; background: rgba(13,15,17,.9); color: var(--lime); font-size: 11px; font-weight: 800; text-decoration: underline; }
     .playback-fallback[hidden] { display: none; }
@@ -170,6 +171,8 @@
     .project-meta b { color: var(--lime); }
     h3 { margin: 0 0 7px; font-size: 17px; line-height: 1.35; }
     .project-body p { min-height: 43px; margin: 0; color: var(--muted); font-size: 12px; }
+    .project-link { display: inline-block; margin-top: 9px; color: var(--lime); font-size: 11px; font-weight: 850; text-decoration: none; }
+    .project-link:hover { text-decoration: underline; }
     .contact {
       display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 26px;
       margin: 96px 0 38px; padding: 34px; border: 1px solid rgba(202,255,61,.2);
@@ -273,7 +276,7 @@
       <section class="section" id="work">
         <div class="section-heading">
           <div><p class="section-kicker">Selected work</p><h2>ผลงานของผม</h2></div>
-          <p class="section-note">วิดีโอปรับขนาดสำหรับมือถือและคอมพิวเตอร์ กดปุ่มเล่นเพื่อเริ่มชม</p>
+          <p class="section-note">รวมงานตัดต่อ งานโมชั่น และมัลติมีเดีย กดปุ่มเล่นเพื่อเริ่มชม</p>
         </div>
         <div class="project-grid">
           <article class="project">
@@ -336,6 +339,25 @@
             </div>
             <div class="project-body"><div class="project-meta"><b>06 · MULTIMEDIA</b><span>GAME</span></div><h3>โปรเจกต์เกม</h3><p>โปรเจกต์เกมที่พัฒนาทักษะการออกแบบและสร้างสื่ออินเทอร์แอคทีฟ</p></div>
           </article>
+          <article class="project">
+            <div class="project-media">
+              <img class="poster" src="assets/motion-clip-cover.svg" alt="" loading="lazy" decoding="async"><div class="poster-shade"></div>
+              <span class="project-number">07 / SELECTED</span><span class="project-type">MOTION GRAPHICS</span>
+              <button class="play-button" type="button" aria-label="เล่นคลิปโมชั่น"><span class="play-icon">▶</span>เล่นวิดีโอ</button>
+              <video class="preview-video" controls playsinline webkit-playsinline preload="none" data-file="motion-clip-mobile.mp4" aria-label="คลิปโมชั่นกราฟิก"></video>
+              <a class="playback-fallback" href="#" target="_blank" rel="noopener" hidden>เปิดวิดีโอในแท็บใหม่</a>
+            </div>
+            <div class="project-body"><div class="project-meta"><b>07 · MOTION GRAPHICS</b><span>MP4</span></div><h3>คลิปโมชั่น</h3><p>วิดีโอโมชั่นกราฟิกตัวอย่าง นำเสนอจังหวะภาพและการเคลื่อนไหวขององค์ประกอบ</p></div>
+          </article>
+          <article class="project">
+            <div class="project-media" data-youtube-id="ZUNBpyYcqrA">
+              <img class="poster" src="assets/tom-yum-motion-cover.svg" alt="" loading="lazy" decoding="async"><div class="poster-shade"></div>
+              <span class="project-number">08 / SELECTED</span><span class="project-type">MOTION VIDEO</span>
+              <button class="play-button" type="button" aria-label="เล่นโมชั่นเรื่องต้มยำกุ้ง"><span class="play-icon">▶</span>เล่นวิดีโอ</button>
+              <iframe class="preview-video youtube-player" title="โมชั่นเรื่องต้มยำกุ้งบน YouTube" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+            <div class="project-body"><div class="project-meta"><b>08 · MOTION VIDEO</b><span>YOUTUBE</span></div><h3>ต้มยำกุ้ง</h3><p>วิดีโอโมชั่นความยาว 1:30 นาที เปิดเล่นในเว็บหรือเลือกดูผ่าน YouTube</p><a class="project-link" href="https://www.youtube.com/watch?v=ZUNBpyYcqrA" target="_blank" rel="noopener">เปิดดูบน YouTube ↗</a></div>
+          </article>
         </div>
       </section>
 
@@ -358,6 +380,14 @@
       const button = panel.querySelector(".play-button");
       const video = panel.querySelector(".preview-video");
       button.addEventListener("click", () => {
+        const youtubeId = panel.dataset.youtubeId;
+        if (youtubeId) {
+          video.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(youtubeId) + "?autoplay=1&playsinline=1&rel=0&origin=" + encodeURIComponent(location.origin);
+          video.classList.add("is-active");
+          button.hidden = true;
+          panel.classList.add("playing");
+          return;
+        }
         const file = video.dataset.file;
         video.src = "assets/videos/" + encodeURIComponent(file);
         video.classList.add("is-active");
