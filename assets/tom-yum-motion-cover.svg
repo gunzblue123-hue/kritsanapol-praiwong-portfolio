@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#32120f"/>
+      <stop offset="1" stop-color="#171512"/>
+    </linearGradient>
+    <radialGradient id="soup">
+      <stop stop-color="#f5a12f"/>
+      <stop offset=".74" stop-color="#da4a24"/>
+      <stop offset="1" stop-color="#8e241d"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffbf67" opacity=".36">
+    <circle cx="845" cy="345" r="255" stroke-width="2"/>
+    <circle cx="845" cy="345" r="220" stroke-width="1"/>
+    <path d="M627 360c94-159 339-204 492-49M660 454c117 132 338 116 435-30" stroke-width="3"/>
+  </g>
+  <circle cx="845" cy="345" r="162" fill="url(#soup)"/>
+  <path d="M754 346c45-71 151-76 193-4-45 58-145 74-193 4z" fill="#5d771f"/>
+  <path d="M817 291c-9 70-27 112-71 143M870 289c6 54 28 98 74 129M846 279c4 42 10 75 0 111" fill="none" stroke="#d9ed87" stroke-width="10" stroke-linecap="round"/>
+  <path d="M780 255c-25-30 13-40-7-69M844 238c-16-36 28-42 9-77M905 249c-6-30 34-37 20-65" fill="none" stroke="#ffd8a2" stroke-opacity=".72" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="1005" cy="202" r="11" fill="#ffbf67"/>
+  <circle cx="659" cy="486" r="8" fill="#caff3d"/>
+  <text x="88" y="110" fill="#ffc476" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="8">SELECTED MOTION WORK · 08</text>
+  <text x="86" y="520" fill="#fff7ee" font-family="Arial,sans-serif" font-size="74" font-weight="800">ต้มยำกุ้ง</text>
+  <text x="90" y="572" fill="#ffc476" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="6">MOTION VIDEO · 01:30</text>
+  <text x="91" y="692" fill="#cdbdb1" font-family="Arial,sans-serif" font-size="18" letter-spacing="3">KRITSANAPOL PRAIWONG</text>
+</svg>
